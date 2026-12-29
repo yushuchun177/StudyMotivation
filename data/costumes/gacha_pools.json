@@ -1,0 +1,32 @@
+{
+  "pools": [
+    {
+      "pool_id": "pool_dress_normal",
+      "pool_name": "普通换装卡池",
+      "pool_type": "dressup",
+      "cost_single": 100,
+      "cost_ten": 900,
+      "reward_type": "costume",
+      "is_limited": false,
+      "start_time": 0,
+      "end_time": 0,
+      "pity_threshold": 10,
+      "costume_ids": ["hair_001", "top_001", "bottom_001", "shoes_001", "acc_001"],
+      "rates": {"N": 0.55, "R": 0.30, "SR": 0.12, "SSR": 0.03}
+    },
+    {
+      "pool_id": "pool_dress_limited",
+      "pool_name": "限定换装卡池",
+      "pool_type": "dressup",
+      "cost_single": 120,
+      "cost_ten": 1080,
+      "reward_type": "costume",
+      "is_limited": true,
+      "start_time": 0,
+      "end_time": 0,
+      "pity_threshold": 10,
+      "costume_ids": ["top_002", "acc_002"],
+      "rates": {"N": 0.0, "R": 0.0, "SR": 0.70, "SSR": 0.30}
+    }
+  ]
+}

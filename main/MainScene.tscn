@@ -1,0 +1,37 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="PackedScene" path="res://ui/scenes/LoadingScene.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://ui/scenes/LobbyScene.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://modules/study/StudyScene.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://modules/dressup/DressUpScene.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://modules/gacha/GachaScene.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://modules/match3/Match3Scene.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://modules/towerdefense/TowerDefenseScene.tscn" id="7"]
+
+[node name="MainScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LoadingScene" parent="." instance=ExtResource("1")]
+visible = false
+
+[node name="LobbyScene" parent="." instance=ExtResource("2")]
+
+[node name="StudyScene" parent="." instance=ExtResource("3")]
+visible = false
+
+[node name="DressUpScene" parent="." instance=ExtResource("4")]
+visible = false
+
+[node name="GachaScene" parent="." instance=ExtResource("5")]
+visible = false
+
+[node name="Match3Scene" parent="." instance=ExtResource("6")]
+visible = false
+
+[node name="TowerDefenseScene" parent="." instance=ExtResource("7")]
+visible = false

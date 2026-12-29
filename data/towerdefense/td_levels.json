@@ -1,0 +1,30 @@
+{
+  "levels": [
+    {
+      "level_id": 1,
+      "name": "古田防线",
+      "waves": 5,
+      "lives": 20,
+      "gold": 240,
+      "path": [[40, 360], [220, 360], [220, 620], [460, 620], [460, 340], [680, 340]],
+      "spots": [[130, 290], [130, 440], [290, 470], [290, 700], [380, 540], [540, 420], [540, 260], [610, 430]],
+      "towers": {
+        "arrow": {"name": "箭塔", "cost": 60, "damage": 14, "range": 140, "fire_rate": 1.6, "kind": "single", "color": "#f2c14e"},
+        "frost": {"name": "冰塔", "cost": 80, "damage": 6, "range": 130, "fire_rate": 1.0, "kind": "slow", "slow": 0.6, "slow_time": 2.0, "color": "#5ec8d8"},
+        "cannon": {"name": "炮塔", "cost": 100, "damage": 24, "range": 150, "fire_rate": 0.65, "kind": "splash", "splash": 55, "color": "#ef7d57"}
+      },
+      "enemy_types": {
+        "grunt": {"name": "步兵", "hp": 60, "speed": 65, "armor": 0, "reward": 12, "color": "#d96b6b"},
+        "runner": {"name": "疾行者", "hp": 40, "speed": 115, "armor": 0, "reward": 14, "color": "#f0a45b"},
+        "heavy": {"name": "重甲", "hp": 180, "speed": 42, "armor": 5, "reward": 22, "color": "#8d99ae"}
+      },
+      "wave_table": [
+        {"groups": [{"type": "grunt", "count": 8, "gap": 0.8}]},
+        {"groups": [{"type": "grunt", "count": 10, "gap": 0.75}, {"type": "runner", "count": 3, "gap": 0.6}]},
+        {"groups": [{"type": "runner", "count": 8, "gap": 0.55}, {"type": "heavy", "count": 2, "gap": 0.9}]},
+        {"groups": [{"type": "heavy", "count": 4, "gap": 0.9}, {"type": "grunt", "count": 10, "gap": 0.7}]},
+        {"groups": [{"type": "heavy", "count": 5, "gap": 0.85}, {"type": "runner", "count": 10, "gap": 0.5}]}
+      ]
+    }
+  ]
+}

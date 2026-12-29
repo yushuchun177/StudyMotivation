@@ -1,0 +1,76 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://ui/scenes/LobbyScene.gd" id="1"]
+[ext_resource type="Script" path="res://ui/common/PointsDisplay.gd" id="2"]
+
+[node name="LobbyScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 20.0
+offset_top = 160.0
+offset_right = 700.0
+offset_bottom = 1240.0
+theme_override_constants/separation = 18
+
+[node name="NicknameLabel" type="Label" parent="Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+theme_override_font_sizes/font_size = 28
+text = "昵称："
+
+[node name="PointsPanel" type="PanelContainer" parent="Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 190)
+
+[node name="PointsDisplay" type="VBoxContainer" parent="Content/PointsPanel"]
+layout_mode = 2
+script = ExtResource("2")
+
+[node name="SyncLabel" type="Label" parent="Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 40)
+theme_override_font_sizes/font_size = 16
+text = "同步状态：offline"
+
+[node name="StatusLabel" type="Label" parent="Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 40)
+theme_override_font_sizes/font_size = 15
+text = ""
+
+[node name="ModuleButtons" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="StudyButton" type="Button" parent="Content/ModuleButtons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "答题"
+
+[node name="DressUpButton" type="Button" parent="Content/ModuleButtons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "换装"
+
+[node name="GachaButton" type="Button" parent="Content/ModuleButtons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "抽卡"
+
+[node name="Match3Button" type="Button" parent="Content/ModuleButtons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "消消乐"
+
+[node name="TowerDefenseButton" type="Button" parent="Content/ModuleButtons"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 80)
+text = "塔防"

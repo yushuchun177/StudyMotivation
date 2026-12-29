@@ -1,0 +1,1292 @@
+{
+  "source": "福建宁德古田小学1~5年级（上）通用知识点题库",
+  "grades": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "questions": [
+    {
+      "question_id": "g1_001",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "3 + 5 = ?",
+      "latex": "3 + 5",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g1_002",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "8 + 7 = ?",
+      "latex": "8 + 7",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "13"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_003",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "9 + 6 = ?",
+      "latex": "9 + 6",
+      "options": [
+        "15",
+        "14",
+        "16",
+        "12"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g1_004",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "10 - 4 = ?",
+      "latex": "10 - 4",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_005",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "13 - 5 = ?",
+      "latex": "13 - 5",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "6"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_006",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "用凑十法计算：8 + 5",
+      "latex": "8 + 5",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_007",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "7 和 9 比大小，应填？",
+      "latex": "7 \\;\\square\\; 9",
+      "options": [
+        ">",
+        "<",
+        "=",
+        "无法比较"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_008",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "分针指 12、时针指 3，是几时？",
+      "latex": "\\text{3 时}",
+      "options": [
+        "2 时",
+        "3 时",
+        "12 时",
+        "4 时"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_009",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "长方形有几条边？",
+      "latex": "\\text{长方形}",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_010",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "正方形有几个角？",
+      "latex": "\\text{正方形}",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g1_011",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1 个十和 6 个一组成的数是？",
+      "latex": "10 + 6",
+      "options": [
+        "61",
+        "16",
+        "10",
+        "6"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_012",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "20 以内最大的数是？",
+      "latex": "\\text{20 以内}",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_013",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "6 + 6 = ?",
+      "latex": "6 + 6",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_014",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "15 - 9 = ?",
+      "latex": "15 - 9",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_015",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "有 9 个苹果，吃了 4 个，还剩几个？",
+      "latex": "9 - 4",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "13"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g1_016",
+      "grade": 1,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "小明排第 5，小红排第 8，他们中间有几人？",
+      "latex": "8 - 5 - 1",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g2_001",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "45 + 23 = ?",
+      "latex": "45 + 23",
+      "options": [
+        "67",
+        "68",
+        "69",
+        "78"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_002",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "78 - 34 = ?",
+      "latex": "78 - 34",
+      "options": [
+        "44",
+        "45",
+        "54",
+        "43"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g2_003",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "3 × 4 = ?",
+      "latex": "3 \\times 4",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "16"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g2_004",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "6 × 7 = ?",
+      "latex": "6 \\times 7",
+      "options": [
+        "36",
+        "42",
+        "48",
+        "49"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_005",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "9 × 8 = ?",
+      "latex": "9 \\times 8",
+      "options": [
+        "63",
+        "72",
+        "81",
+        "71"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_006",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "5 × 5 = ?",
+      "latex": "5 \\times 5",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "15"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_007",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1 米等于多少厘米？",
+      "latex": "1\\,\\text{米} = ?\\,\\text{厘米}",
+      "options": [
+        "10",
+        "100",
+        "1",
+        "1000"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_008",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "三角尺上有几个角？",
+      "latex": "\\triangle",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_009",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "长方形有几个直角？",
+      "latex": "\\text{长方形}",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g2_010",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "56 + 27 = ?",
+      "latex": "56 + 27",
+      "options": [
+        "73",
+        "83",
+        "84",
+        "93"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_011",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "91 - 48 = ?",
+      "latex": "91 - 48",
+      "options": [
+        "43",
+        "44",
+        "53",
+        "42"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g2_012",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "2 × 9 = ?",
+      "latex": "2 \\times 9",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "11"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_013",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "8 × 6 = ?",
+      "latex": "8 \\times 6",
+      "options": [
+        "42",
+        "46",
+        "48",
+        "56"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g2_014",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "一支铅笔约长 18（  ）",
+      "latex": "\\text{18 (  )}",
+      "options": [
+        "米",
+        "厘米",
+        "分米",
+        "千米"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g2_015",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "4 × 4 + 5 = ?",
+      "latex": "4 \\times 4 + 5",
+      "options": [
+        "16",
+        "20",
+        "21",
+        "25"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g2_016",
+      "grade": 2,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "6 组同学，每组 3 人，共多少人？",
+      "latex": "6 \\times 3",
+      "options": [
+        "9",
+        "12",
+        "18",
+        "24"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g3_001",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "345 + 267 = ?",
+      "latex": "345 + 267",
+      "options": [
+        "602",
+        "612",
+        "622",
+        "512"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_002",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "800 - 356 = ?",
+      "latex": "800 - 356",
+      "options": [
+        "444",
+        "454",
+        "544",
+        "434"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g3_003",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "24 × 3 = ?",
+      "latex": "24 \\times 3",
+      "options": [
+        "62",
+        "72",
+        "82",
+        "69"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_004",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "125 × 4 = ?",
+      "latex": "125 \\times 4",
+      "options": [
+        "400",
+        "450",
+        "500",
+        "520"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g3_005",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1/2 + 1/2 = ?",
+      "latex": "\\frac{1}{2} + \\frac{1}{2}",
+      "options": [
+        "\\frac{1}{4}",
+        "\\frac{1}{2}",
+        "1",
+        "2"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g3_006",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "3/5 里有几个 1/5？",
+      "latex": "\\frac{3}{5} \\div \\frac{1}{5}",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "8"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_007",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "长方形长 8 厘米、宽 5 厘米，周长是？",
+      "latex": "C = (8 + 5) \\times 2",
+      "options": [
+        "13 厘米",
+        "26 厘米",
+        "40 厘米",
+        "18 厘米"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_008",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "正方形边长 6 厘米，周长是？",
+      "latex": "C = 6 \\times 4",
+      "options": [
+        "12 厘米",
+        "24 厘米",
+        "30 厘米",
+        "36 厘米"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_009",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1 时等于多少分？",
+      "latex": "1\\,\\text{时} = ?\\,\\text{分}",
+      "options": [
+        "30",
+        "60",
+        "100",
+        "120"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_010",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1 千克等于多少克？",
+      "latex": "1\\,\\text{千克} = ?\\,\\text{克}",
+      "options": [
+        "100",
+        "1000",
+        "10",
+        "500"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_011",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "36 × 2 = ?",
+      "latex": "36 \\times 2",
+      "options": [
+        "62",
+        "72",
+        "76",
+        "66"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_012",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "7 × 8 + 6 = ?",
+      "latex": "7 \\times 8 + 6",
+      "options": [
+        "54",
+        "62",
+        "64",
+        "70"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_013",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "500 × 6 = ?",
+      "latex": "500 \\times 6",
+      "options": [
+        "300",
+        "3000",
+        "3010",
+        "3600"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_014",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "一个鸡蛋约重 50（  ）",
+      "latex": "\\text{50 (  )}",
+      "options": [
+        "千克",
+        "克",
+        "吨",
+        "米"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g3_015",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "4/7 与 3/7 比较，哪个大？",
+      "latex": "\\frac{4}{7} \\;\\square\\; \\frac{3}{7}",
+      "options": [
+        "4/7 大",
+        "3/7 大",
+        "相等",
+        "无法比较"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g3_016",
+      "grade": 3,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "教室长 8 米、宽 6 米，绕一圈是？",
+      "latex": "C = (8 + 6) \\times 2",
+      "options": [
+        "14 米",
+        "28 米",
+        "48 米",
+        "20 米"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_001",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "十万写作？",
+      "latex": "100000",
+      "options": [
+        "10000",
+        "100000",
+        "1000000",
+        "1000"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_002",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "5000000 里有多少个万？",
+      "latex": "5000000 \\div 10000",
+      "options": [
+        "50",
+        "500",
+        "5000",
+        "5"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_003",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "123 × 45 = ?",
+      "latex": "123 \\times 45",
+      "options": [
+        "5435",
+        "5535",
+        "5635",
+        "4435"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_004",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "240 × 30 = ?",
+      "latex": "240 \\times 30",
+      "options": [
+        "720",
+        "7200",
+        "72000",
+        "6200"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_005",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "360 ÷ 40 = ?",
+      "latex": "360 \\div 40",
+      "options": [
+        "8",
+        "9",
+        "90",
+        "6"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_006",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "720 ÷ 60 = ?",
+      "latex": "720 \\div 60",
+      "options": [
+        "10",
+        "12",
+        "120",
+        "11"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_007",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1 周角等于多少度？",
+      "latex": "1\\,\\text{周角} = ?^{\\circ}",
+      "options": [
+        "90^{\\circ}",
+        "180^{\\circ}",
+        "270^{\\circ}",
+        "360^{\\circ}"
+      ],
+      "answer_index": 3,
+      "points": 10
+    },
+    {
+      "question_id": "g4_008",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "钝角的度数是？",
+      "latex": "90^{\\circ} < \\angle < 180^{\\circ}",
+      "options": [
+        "大于 90° 小于 180°",
+        "等于 90°",
+        "小于 90°",
+        "等于 180°"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g4_009",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "平行四边形有几组对边平行？",
+      "latex": "\\text{平行四边形}",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_010",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "梯形有几组对边平行？",
+      "latex": "\\text{梯形}",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g4_011",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "25 × 4 = ?",
+      "latex": "25 \\times 4",
+      "options": [
+        "50",
+        "75",
+        "100",
+        "125"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g4_012",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "125 × 8 = ?",
+      "latex": "125 \\times 8",
+      "options": [
+        "100",
+        "1000",
+        "10000",
+        "800"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_013",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "450 ÷ 90 = ?",
+      "latex": "450 \\div 90",
+      "options": [
+        "4",
+        "5",
+        "50",
+        "6"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_014",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "条形统计图便于比较什么？",
+      "latex": "\\text{条形统计图}",
+      "options": [
+        "数量多少",
+        "变化趋势",
+        "部分与整体",
+        "时间"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g4_015",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "999 ÷ 99 的商约是？",
+      "latex": "999 \\div 99",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "100"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g4_016",
+      "grade": 4,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1 亿里有几个一千万？",
+      "latex": "100000000 \\div 10000000",
+      "options": [
+        "10",
+        "100",
+        "1000",
+        "5"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g5_001",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "0.6 × 4 = ?",
+      "latex": "0.6 \\times 4",
+      "options": [
+        "0.24",
+        "2.4",
+        "24",
+        "1.4"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_002",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "1.25 × 8 = ?",
+      "latex": "1.25 \\times 8",
+      "options": [
+        "1",
+        "10",
+        "100",
+        "8"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_003",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "3.6 ÷ 0.6 = ?",
+      "latex": "3.6 \\div 0.6",
+      "options": [
+        "0.6",
+        "6",
+        "60",
+        "3"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_004",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "7.2 ÷ 0.9 = ?",
+      "latex": "7.2 \\div 0.9",
+      "options": [
+        "8",
+        "0.8",
+        "80",
+        "7"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g5_005",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "解方程：x + 5 = 12",
+      "latex": "x + 5 = 12",
+      "options": [
+        "5",
+        "7",
+        "17",
+        "6"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_006",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "解方程：3x = 18",
+      "latex": "3x = 18",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "54"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_007",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "平行四边形底 6、高 4，面积是？",
+      "latex": "S = a \\times h",
+      "options": [
+        "10",
+        "24",
+        "12",
+        "48"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_008",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "三角形底 8、高 5，面积是？",
+      "latex": "S = a \\times h \\div 2",
+      "options": [
+        "40",
+        "20",
+        "13",
+        "18"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_009",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "梯形上底 3、下底 7、高 4，面积是？",
+      "latex": "S = (a + b) \\times h \\div 2",
+      "options": [
+        "20",
+        "40",
+        "10",
+        "24"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g5_010",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "数对 (3, 5) 表示？",
+      "latex": "(3, 5)",
+      "options": [
+        "第 5 列第 3 行",
+        "第 3 列第 5 行",
+        "第 3 行第 5 列",
+        "第 8 列"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_011",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "掷一枚骰子，点数是偶数的可能性是？",
+      "latex": "P(\\text{偶数})",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "1"
+      ],
+      "answer_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "g5_012",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "0.25 × 4 = ?",
+      "latex": "0.25 \\times 4",
+      "options": [
+        "0.1",
+        "1",
+        "10",
+        "0.01"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_013",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "5.6 ÷ 7 = ?",
+      "latex": "5.6 \\div 7",
+      "options": [
+        "0.8",
+        "8",
+        "0.08",
+        "80"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g5_014",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "解方程：2x - 3 = 7",
+      "latex": "2x - 3 = 7",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "10"
+      ],
+      "answer_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "g5_015",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "三角形菜地底 12 米、高 8 米，面积是？",
+      "latex": "S = 12 \\times 8 \\div 2",
+      "options": [
+        "48 平方米",
+        "96 平方米",
+        "20 平方米",
+        "24 平方米"
+      ],
+      "answer_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "g5_016",
+      "grade": 5,
+      "term": "上",
+      "subject": "数学",
+      "prompt": "盒子里 3 红 2 蓝，摸到红球的可能性是？",
+      "latex": "P(\\text{红}) = \\frac{3}{5}",
+      "options": [
+        "2/5",
+        "3/5",
+        "1/2",
+        "1"
+      ],
+      "answer_index": 1,
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "levels": [
+    {"level_id": 1, "width": 6, "height": 8, "moves": 20, "goal": 1000, "gem_types": 5}
+  ]
+}

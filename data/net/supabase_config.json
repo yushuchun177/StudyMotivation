@@ -1,0 +1,9 @@
+{
+  "url": "",
+  "anon_key": "",
+  "table": "players",
+  "id_field": "player_id",
+  "require_auth": false,
+  "timeout": 10.0,
+  "auto_sync_on_start": true
+}

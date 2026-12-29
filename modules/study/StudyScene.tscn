@@ -1,0 +1,111 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://modules/study/StudyManager.gd" id="1"]
+[ext_resource type="Script" path="res://modules/study/QuestionView.gd" id="2"]
+[ext_resource type="Script" path="res://modules/study/StudyUI.gd" id="3"]
+[ext_resource type="Script" path="res://modules/study/StudyScene.gd" id="4"]
+
+[node name="StudyScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4")
+
+[node name="StudyManager" type="Node" parent="."]
+script = ExtResource("1")
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 152.0
+offset_right = 704.0
+offset_bottom = 216.0
+
+[node name="TitleLabel" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "答题"
+
+[node name="BackButton" type="Button" parent="Header"]
+layout_mode = 2
+custom_minimum_size = Vector2(96, 56)
+text = "返回"
+
+[node name="StatusLabel" type="Label" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 224.0
+offset_right = 704.0
+offset_bottom = 268.0
+theme_override_font_sizes/font_size = 16
+text = "答题状态"
+
+[node name="QuestionView" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 280.0
+offset_right = 704.0
+offset_bottom = 920.0
+theme_override_constants/separation = 14
+script = ExtResource("2")
+
+[node name="PromptLabel" type="Label" parent="QuestionView"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 56)
+text = ""
+
+[node name="LatexLabel" type="RichTextLabel" parent="QuestionView"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 56)
+bbcode_enabled = true
+fit_content = true
+scroll_active = false
+text = ""
+
+[node name="OptionsBox" type="VBoxContainer" parent="QuestionView"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SubmitButton" type="Button" parent="QuestionView"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 72)
+text = "提交答案"
+
+[node name="FeedbackLabel" type="Label" parent="QuestionView"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 48)
+text = ""
+
+[node name="StudyUI" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 930.0
+offset_right = 704.0
+offset_bottom = 1250.0
+theme_override_constants/separation = 8
+script = ExtResource("3")
+
+[node name="GradeBar" type="HBoxContainer" parent="StudyUI"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ScoreLabel" type="Label" parent="StudyUI"]
+layout_mode = 2
+text = "本次得分：0"
+
+[node name="PointsLabel" type="Label" parent="StudyUI"]
+layout_mode = 2
+text = "学习积分：0"
+
+[node name="WrongLabel" type="Label" parent="StudyUI"]
+layout_mode = 2
+text = "错题记录：0 题"
+
+[node name="NextButton" type="Button" parent="StudyUI"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 68)
+text = "下一题"

@@ -1,0 +1,18 @@
+{
+  "player_id": "",
+  "nickname": "学习小助手",
+  "coins": 0,
+  "study_points": 0,
+  "gacha_points": 1000,
+  "match3_points": 0,
+  "td_points": 0,
+  "unlocked_costumes": [],
+  "equipped": {},
+  "gacha_records": [],
+  "pity_progress": {},
+  "unlocked_modules": ["study", "dressup", "gacha", "match3", "towerdefense"],
+  "settings": {"sync_enabled": false},
+  "has_unsynced_changes": true,
+  "last_save_time": 0,
+  "create_time": 0
+}

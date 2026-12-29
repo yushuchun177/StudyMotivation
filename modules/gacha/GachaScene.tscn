@@ -1,0 +1,89 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://modules/gacha/GachaManager.gd" id="1"]
+[ext_resource type="Script" path="res://modules/gacha/GachaUI.gd" id="2"]
+[ext_resource type="Script" path="res://modules/gacha/GachaResultDisplay.gd" id="3"]
+
+[node name="GachaScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2")
+
+[node name="GachaManager" type="Node" parent="."]
+script = ExtResource("1")
+
+[node name="Header" type="HBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 152.0
+offset_right = 704.0
+offset_bottom = 216.0
+
+[node name="TitleLabel" type="Label" parent="Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "抽卡"
+
+[node name="BackButton" type="Button" parent="Header"]
+layout_mode = 2
+custom_minimum_size = Vector2(96, 56)
+text = "返回"
+
+[node name="StatusLabel" type="Label" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 224.0
+offset_right = 704.0
+offset_bottom = 268.0
+theme_override_font_sizes/font_size = 16
+text = "抽卡状态"
+
+[node name="Content" type="VBoxContainer" parent="."]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 280.0
+offset_right = 704.0
+offset_bottom = 1240.0
+theme_override_constants/separation = 20
+
+[node name="PoolButtons" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="NormalPoolButton" type="Button" parent="Content/PoolButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 76)
+text = "普通卡池"
+
+[node name="LimitedPoolButton" type="Button" parent="Content/PoolButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 76)
+text = "限定卡池"
+
+[node name="DrawButtons" type="HBoxContainer" parent="Content"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SingleButton" type="Button" parent="Content/DrawButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 84)
+text = "单抽"
+
+[node name="TenButton" type="Button" parent="Content/DrawButtons"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 84)
+text = "十连"
+
+[node name="ResultDisplay" type="Control" parent="Content"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 400)
+script = ExtResource("3")

@@ -1,0 +1,11 @@
+{
+  "costumes": [
+    {"costume_id": "hair_001", "name": "短发", "category": "发型", "rarity": "N", "pool_id": "pool_dress_normal", "unlock_cost": 100, "is_limited": false, "icon_path": "res://data/costumes/hair_001.png", "model_path": "", "description": "基础短发", "placeholder_color": "#f2c14e"},
+    {"costume_id": "top_001", "name": "粉色卫衣", "category": "上衣", "rarity": "R", "pool_id": "pool_dress_normal", "unlock_cost": 300, "is_limited": false, "icon_path": "res://data/costumes/icon_001.png", "model_path": "res://costumes/top_pink_hoodie.png", "description": "基础粉色卫衣", "placeholder_color": "#ef7d57"},
+    {"costume_id": "bottom_001", "name": "牛仔裤", "category": "下装", "rarity": "N", "pool_id": "pool_dress_normal", "unlock_cost": 150, "is_limited": false, "icon_path": "", "model_path": "", "description": "基础牛仔裤", "placeholder_color": "#5ec8d8"},
+    {"costume_id": "shoes_001", "name": "运动鞋", "category": "鞋子", "rarity": "N", "pool_id": "pool_dress_normal", "unlock_cost": 120, "is_limited": false, "icon_path": "", "model_path": "", "description": "基础运动鞋", "placeholder_color": "#7ee08a"},
+    {"costume_id": "acc_001", "name": "星星徽章", "category": "配饰", "rarity": "SR", "pool_id": "pool_dress_normal", "unlock_cost": 600, "is_limited": false, "icon_path": "", "model_path": "", "description": "学习徽章", "placeholder_color": "#b892ff"},
+    {"costume_id": "top_002", "name": "限定学士服", "category": "上衣", "rarity": "SSR", "pool_id": "pool_dress_limited", "unlock_cost": 1200, "is_limited": true, "icon_path": "", "model_path": "", "description": "限定服装", "placeholder_color": "#ff5964"},
+    {"costume_id": "acc_002", "name": "限定桂冠", "category": "配饰", "rarity": "SR", "pool_id": "pool_dress_limited", "unlock_cost": 700, "is_limited": true, "icon_path": "", "model_path": "", "description": "限定配饰", "placeholder_color": "#f2c14e"}
+  ]
+}

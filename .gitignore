@@ -1,0 +1,12 @@
+.godot/
+*.uid
+_q.gd
+_DemoVerify.gd
+_DemoVerify.tscn
+_Smoke.gd
+_Smoke.tscn
+_Verify.gd
+_Verify.tscn
+_mock_*
+export/windows/*.exe
+export/windows/*.pck
