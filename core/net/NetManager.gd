@@ -8,8 +8,12 @@ const MAX_RETRY: int = 3
 const CONFIG_PATH: String = "res://data/net/supabase_config.json"
 
 var config: Dictionary = {}
+var provider: String = "leancloud"
 var base_url: String = ""
 var anon_key: String = ""
+var app_id: String = ""
+var app_key: String = ""
+var lc_class: String = "Player"
 var table: String = "players"
 var id_field: String = "player_id"
 var require_auth: bool = false
@@ -22,6 +26,7 @@ var dirty: bool = false
 var retry_count: int = 0
 
 var _http: HTTPRequest
+var _http_busy: bool = false
 var _queue: Array[Dictionary] = []
 var _pending_method: String = ""
 var _pending_path: String = ""
@@ -43,8 +48,16 @@ func _ready() -> void:
 
 func reload_config() -> void:
 	config = _read_config(CONFIG_PATH)
+	provider = str(config.get("provider", "leancloud")).strip_edges().to_lower()
+	if provider != "supabase":
+		provider = "leancloud"
 	base_url = str(config.get("url", "")).strip_edges().trim_suffix("/")
 	anon_key = str(config.get("anon_key", "")).strip_edges()
+	app_id = str(config.get("app_id", "")).strip_edges()
+	app_key = str(config.get("app_key", "")).strip_edges()
+	lc_class = str(config.get("class_name", "Player")).strip_edges()
+	if lc_class.is_empty():
+		lc_class = "Player"
 	table = str(config.get("table", "players")).strip_edges()
 	if table.is_empty():
 		table = "players"
@@ -72,17 +85,22 @@ func _read_config(path: String) -> Dictionary:
 
 func _refresh_offline_mode() -> void:
 	var url_ok: bool = base_url.begins_with("https://") or base_url.begins_with("http://")
-	var key_ok: bool = not anon_key.is_empty()
+	var key_ok: bool = (not app_id.is_empty() and not app_key.is_empty()) if provider == "leancloud" else not anon_key.is_empty()
 	var auth_ok: bool = not require_auth or is_authenticated
 	offline_mode = not (url_ok and key_ok and auth_ok)
 	if offline_mode:
 		sync_status_changed.emit("offline", _offline_reason())
 	else:
-		sync_status_changed.emit("ready", "Supabase 已连接配置")
+		sync_status_changed.emit("ready", "云服务已连接配置")
 
 
 func _offline_reason() -> String:
-	if not (base_url.begins_with("https://") or base_url.begins_with("http://")) or anon_key.is_empty():
+	var url_ok: bool = base_url.begins_with("https://") or base_url.begins_with("http://")
+	if provider == "leancloud":
+		if not url_ok or app_id.is_empty() or app_key.is_empty():
+			return "未配置 LeanCloud，使用本地存档"
+		return "离线模式，使用本地存档"
+	if not url_ok or anon_key.is_empty():
 		return "未配置 Supabase，使用本地存档"
 	if require_auth and not is_authenticated:
 		return "未登录，使用本地存档"
@@ -165,7 +183,7 @@ func _dispatch(method: String, path: String, payload: Dictionary) -> void:
 		request_failed.emit(method, path, ERR_UNCONFIGURED)
 		sync_status_changed.emit("offline", _offline_reason())
 		return
-	if _http == null or _http.is_processing_request():
+	if _http == null or _http_busy:
 		_queue.append({"method": method, "path": path, "payload": payload.duplicate(true)})
 		sync_status_changed.emit("pending", "请求排队中")
 		return
@@ -182,13 +200,22 @@ func _send(method: String, path: String, payload: Dictionary) -> void:
 	if not query.is_empty():
 		url += ("&" if "?" in url else "?") + query
 
-	var auth_token: String = access_token if not access_token.is_empty() else anon_key
-	var headers: PackedStringArray = PackedStringArray([
-		"apikey: " + anon_key,
-		"Authorization: Bearer " + auth_token,
-		"Accept: application/json",
-		"Content-Type: application/json"
-	])
+	var headers: PackedStringArray
+	if provider == "leancloud":
+		headers = PackedStringArray([
+			"X-LC-Id: " + app_id,
+			"X-LC-Key: " + app_key,
+			"Accept: application/json",
+			"Content-Type: application/json"
+		])
+	else:
+		var auth_token: String = access_token if not access_token.is_empty() else anon_key
+		headers = PackedStringArray([
+			"apikey: " + anon_key,
+			"Authorization: Bearer " + auth_token,
+			"Accept: application/json",
+			"Content-Type: application/json"
+		])
 	var prefer: String = str(payload.get("_prefer", "")).strip_edges()
 	if not prefer.is_empty():
 		headers.append("Prefer: " + prefer)
@@ -210,12 +237,15 @@ func _send(method: String, path: String, payload: Dictionary) -> void:
 		"PUT": verb = HTTPClient.METHOD_PUT
 		"DELETE": verb = HTTPClient.METHOD_DELETE
 
+	_http_busy = true
 	var err: Error = _http.request(url, headers, verb, body_text)
 	if err != OK:
+		_http_busy = false
 		_sync_failed(err)
 
 
 func _on_http_completed(result: int, response_code: int, _headers: PackedStringArray, body: PackedByteArray) -> void:
+	_http_busy = false
 	if result == HTTPRequest.RESULT_SUCCESS and response_code >= 200 and response_code < 300:
 		reset_retry()
 		var text: String = body.get_string_from_utf8()
@@ -262,7 +292,7 @@ func _sync_failed(code: int) -> void:
 
 
 func _drain_queue() -> void:
-	if _queue.is_empty() or _http == null or _http.is_processing_request():
+	if _queue.is_empty() or _http == null or _http_busy:
 		return
 	var item: Dictionary = _queue.pop_front()
 	_dispatch(str(item["method"]), str(item["path"]), item["payload"])

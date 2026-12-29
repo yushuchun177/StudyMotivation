@@ -10,12 +10,28 @@
 6. 塔防：选箭塔/冰塔/炮塔后点击地图建造点放置；点击已有塔可升级或出售；点「开始波次」观察敌人移动、塔自动开火、击杀得金币与塔防积分、漏怪扣生命；胜利/失败弹窗。
 7. 存档：任意积分变化后查看 `%APPDATA%/Godot/app_userdata/Study Motivation/study_motivation_save.json`，重启游戏验证读取。
 8. 打包：用 Godot 导出 "Windows Desktop" 预设，产物为 `export/windows/StudyMotivation.exe`，双击可运行。
-9. Supabase 联网：填好 `data/net/supabase_config.json` 后启动，顶栏同步状态应从 `offline` 变为 `synced`；点顶栏「同步」可手动触发，答一道题会自动上传。到 Supabase → Table Editor → `players` 核对记录。
+9. 云端同步：填好 `data/net/supabase_config.json` 后启动，顶栏同步状态应从 `offline` 变为 `synced`；点顶栏「同步」可手动触发，答一道题会自动上传。到云控制台核对 `Player` / `players` 表中的记录。
 
-## Supabase 配置
+## 云端配置（默认 LeanCloud 国际版，免费无卡无谷歌）
 
-1. supabase.com 建项目 → Settings → API，取 Project URL 与 anon public key。
-2. SQL Editor 建表（字段对齐 `PlayerData`）：
+1. 打开 leancloud.app（国际版）→ 邮箱注册并验证手机号 → 创建应用，选「开发版」（免费：1 GB 存储、3 万次/天 API）。
+2. 控制台 → 设置 → 应用凭证，抄下 **App ID**、**App Key**、**服务器地址**（形如 `https://xxx.api.lncldglobal.com`）。
+3. 数据存储 → 创建 Class `Player`，权限设为所有用户可读写（测试用）。
+4. 填入 `data/net/supabase_config.json`：
+
+```json
+"provider": "leancloud",
+"url": "https://xxx.api.lncldglobal.com/1.1",
+"app_id": "你的 App ID",
+"app_key": "你的 App Key",
+"class_name": "Player"
+```
+
+留空则自动离线降级，只读本地存档。
+
+## 切换到 Supabase（可选）
+
+把 `provider` 改为 `"supabase"`，填 `url`（`https://<项目>.supabase.co/rest/v1`）与 `anon_key`，并在 SQL Editor 建表：
 
 ```sql
 create table if not exists public.players (
@@ -39,8 +55,7 @@ create policy "anon_dev_access" on public.players
   for all to anon using (true) with check (true);
 ```
 
-3. 填入 `data/net/supabase_config.json`：`url` 填 `https://<项目>.supabase.co/rest/v1`，`anon_key` 填 anon public key。留空则自动离线降级，只读本地存档。
-4. `NetManager` 用 HTTPRequest 发送 REST 请求（带 `apikey` 与 `Authorization: Bearer`）；`SupabaseClient` 上传成功确认后才清 dirty，`local_first_no_overwrite` 保证本地未上传修改不被远端覆盖。
+两种后端共用 `NetManager` 的 HTTPRequest 与 `SupabaseClient` 的上传确认、冲突字段检测和 `local_first_no_overwrite` 策略：本地有未上传修改时绝不下载覆盖。
 
 ## 待实现清单
 

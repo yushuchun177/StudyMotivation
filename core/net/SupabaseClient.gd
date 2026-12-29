@@ -14,6 +14,8 @@ var base_url: String = ""
 var net: NetManager
 var _active_op: String = ""
 var _active_path: String = ""
+var _lc_object_id: String = ""
+var _pending_upload_body: Dictionary = {}
 
 
 func _init(net_manager: NetManager = null) -> void:
@@ -51,6 +53,17 @@ func upload_player_data() -> bool:
 		if full.has(key):
 			clean[key] = full[key]
 	clean[net.id_field] = pid
+	if net.provider == "leancloud":
+		_pending_upload_body = clean
+		if not _lc_object_id.is_empty():
+			_active_op = "upload"
+			_active_path = _lc_path() + "/" + _lc_object_id
+			net.put(_active_path, {"body": clean})
+		else:
+			_active_op = "lc_lookup"
+			_active_path = _lc_path()
+			net.request_get(_active_path, {"_query": _lc_where(pid)})
+		return true
 	var path: String = "/" + net.table
 	var query: String = net.id_field + "=eq." + pid.uri_encode()
 	_active_op = "upload"
@@ -69,6 +82,9 @@ func download_player_data() -> Dictionary:
 	var pid: String = _ensure_player_id(p)
 	var path: String = "/" + net.table
 	var query: String = net.id_field + "=eq." + pid.uri_encode() + "&select=*"
+	if net.provider == "leancloud":
+		path = _lc_path()
+		query = _lc_where(pid)
 	_active_op = "download"
 	_active_path = path
 	net.request_get(path, {"_query": query})
@@ -117,6 +133,24 @@ func merge_strategy(conflict_fields: Array[String]) -> Dictionary:
 	}
 
 
+func _lc_path() -> String:
+	return "/classes/" + net.lc_class
+
+
+func _lc_where(pid: String) -> String:
+	return "where=" + JSON.stringify({net.id_field: pid}).uri_encode()
+
+
+func _lc_extract_object_id(raw: Variant) -> String:
+	if raw is Array:
+		for item in raw:
+			if item is Dictionary and str(item.get("objectId", "")) != "":
+				return str(item["objectId"])
+	elif raw is Dictionary and str(raw.get("objectId", "")) != "":
+		return str(raw["objectId"])
+	return ""
+
+
 func _ensure_player_id(p: PlayerData) -> String:
 	if not p.player_id.is_empty():
 		return p.player_id
@@ -136,17 +170,36 @@ func _on_request_completed(method: String, path: String, response: Dictionary) -
 	var op: String = _active_op
 	_active_op = ""
 	_active_path = ""
+	if op == "lc_lookup":
+		var oid: String = _lc_extract_object_id(response.get("body", {}))
+		_lc_object_id = oid
+		var target_path: String = _lc_path()
+		var verb: String = "POST"
+		if not oid.is_empty():
+			target_path += "/" + oid
+			verb = "PUT"
+		_active_op = "upload"
+		_active_path = target_path
+		if verb == "PUT":
+			net.put(target_path, {"body": _pending_upload_body})
+		else:
+			net.post(target_path, {"body": _pending_upload_body})
+		return
 	if op == "upload":
 		DataManager.clear_dirty()
 		net.dirty = false
 		SaveManager.save_save()
-		sync_finished.emit("synced", "已同步到 Supabase")
+		sync_finished.emit("synced", "已同步到 " + _provider_name())
 		return
 	if op == "update":
 		sync_finished.emit("synced", "字段已提交")
 		return
 	if op == "download":
 		_apply_remote(response.get("body", {}))
+
+
+func _provider_name() -> String:
+	return "LeanCloud" if net != null and net.provider == "leancloud" else "Supabase"
 
 
 func _apply_remote(raw: Variant) -> void:
@@ -161,6 +214,8 @@ func _apply_remote(raw: Variant) -> void:
 	if remote.is_empty():
 		sync_finished.emit("synced", "远端暂无记录")
 		return
+	if net != null and net.provider == "leancloud":
+		_lc_object_id = str(remote.get("objectId", _lc_object_id))
 	var local: Dictionary = DataManager.get_player_data().to_dict()
 	var conflicts: Array[String] = detect_conflicts(local, remote)
 	var _strategy: Dictionary = merge_strategy(conflicts)
@@ -181,7 +236,7 @@ func _apply_remote(raw: Variant) -> void:
 		conflict_found.emit(conflicts)
 		sync_finished.emit("conflict", "冲突字段保留本地：" + ", ".join(conflicts))
 	else:
-		sync_finished.emit("synced", "已从 Supabase 拉取")
+		sync_finished.emit("synced", "已从 " + _provider_name() + " 拉取")
 
 
 func _on_request_failed(_method: String, path: String, error_code: int) -> void:

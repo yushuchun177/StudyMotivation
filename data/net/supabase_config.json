@@ -1,6 +1,10 @@
 {
+  "provider": "leancloud",
   "url": "",
+  "app_id": "",
+  "app_key": "",
   "anon_key": "",
+  "class_name": "Player",
   "table": "players",
   "id_field": "player_id",
   "require_auth": false,
